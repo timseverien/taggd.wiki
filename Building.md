@@ -1,6 +1,6 @@
 Taggd uses Gulp to compile scripts.
 
-## Commands
+## Tasks
 
 - `gulp [default]` - Is a synonym for `gulp build`
 - `gulp build` - Builds scripts and styles
