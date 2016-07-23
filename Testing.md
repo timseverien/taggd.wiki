@@ -10,4 +10,4 @@ npm test
 
 ## Creating tests
 
-Tests are placed in the `tests`-directory. The `behavior` and `units` directories contain tests for each class. Whenever adding new features or fixing bugs, tests must be added to cover them.
+Tests are placed in the `tests` directory. The `behavior` and `units` subdirectories contain tests for each class. Whenever adding new features or fixing bugs, tests must be added to cover them. 100% code coverage is preferred.
